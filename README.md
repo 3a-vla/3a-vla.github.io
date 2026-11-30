@@ -21,6 +21,12 @@ Publish from the `main` branch and the repository root (`/`). `.nojekyll` keeps 
 
 ## Traffic statistics
 
-A small, muted [Flag Counter visitor map](https://s05.flagcounter.com/more/NEb2/) appears at the bottom of the page. Click the map to see country-level visitor counts and history. The widget image is requested once per page load only on `3a-vla.github.io`, including visits that do not scroll to the footer; local previews do not send visits. A globe icon links to the statistics if the service cannot load.
+The main page has a compact, visible Flag Counter in the footer corner. The provider requires this counter to remain visible and linked. It records visits only on `3a-vla.github.io`; local previews and the dashboard do not add visits. Counter ID: `NEb2` on `s05.flagcounter.com`.
 
-Counter ID: `NEb2` on `s05.flagcounter.com`. This is a public counter created for this project. Country locations are approximate IP-based results, and historical traffic before installation is not included. Flag Counter counts returning visitors according to its own visitor interval; the figures are not a count of distinct people or button clicks. See the [provider FAQ](https://s05.flagcounter.com/faq.html) for counting details. The former Busuanzi counter has been removed to avoid running two trackers.
+The unlisted dashboard at https://3a-vla.github.io/xx/ shows a rotating globe and country totals. It is not linked from the project page and includes `noindex` metadata. It is an unlisted public URL, not password-protected. Country markers use representative country positions, not precise visitor locations.
+
+The `Refresh visitor globe data` workflow runs every 30 minutes and copies public aggregate counts to the `codex/visitor-data` branch. It never changes the main site branch. The dashboard reads that live JSON and falls back to its bundled snapshot if the data branch cannot be reached; it displays the snapshot time and flags delayed updates. Failed or incomplete fetches do not replace the last valid snapshot. GitHub may delay scheduled workflows. The source statistics remain linked for up-to-date counts.
+
+Run `python3 -m unittest discover -s scripts -p test_visitor_stats.py` to check the parser. To refresh a local snapshot: `python3 scripts/update_visitor_stats.py --output xx/visitors.json`.
+
+Counts follow [Flag Counter's visitor rules](https://s05.flagcounter.com/faq.html), are approximate, and exclude traffic before installation. No individual IP addresses are stored in this repository. See `xx/SOURCES.md` for the globe's data and library sources.

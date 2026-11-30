@@ -1,0 +1,47 @@
+name: Refresh visitor globe data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visitor-stats.yml'
+      - 'scripts/update_visitor_stats.py'
+      - 'scripts/test_visitor_stats.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visitor-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate the country parser
+        run: python3 -m unittest discover -s scripts -p test_visitor_stats.py
+      - name: Fetch public country totals
+        run: python3 scripts/update_visitor_stats.py --output "$RUNNER_TEMP/visitors.json"
+      - name: Publish data without rebuilding the project website
+        shell: bash
+        run: |
+          if git ls-remote --exit-code --heads origin refs/heads/codex/visitor-data > /dev/null; then
+            git fetch origin codex/visitor-data --depth=1
+            git checkout -B codex/visitor-data FETCH_HEAD
+          else
+            git checkout --orphan codex/visitor-data
+            git rm -rf .
+          fi
+          cp "$RUNNER_TEMP/visitors.json" visitors.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add visitors.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh aggregate visitor counts'
+          git push origin HEAD:refs/heads/codex/visitor-data

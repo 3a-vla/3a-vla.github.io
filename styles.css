@@ -80,13 +80,9 @@
 
 #table-mc thead .task-icon{background:transparent;mix-blend-mode:multiply;margin-right:7px;width:22px;height:22px}
 
-/* A quiet visitor map at the very bottom of the page. */
-footer.wrap{flex-wrap:wrap}
-footer .site-statistics{flex-basis:100%;order:4;display:flex;justify-content:center;padding-top:6px}
-.visitor-map{display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--muted);text-align:center}
-.visitor-map-image{display:block;width:160px;height:90px;opacity:.65;filter:saturate(.15);transition:opacity .2s,filter .2s}
-.visitor-map-image img,.visitor-map-image svg{display:block;width:160px;height:90px;object-fit:contain}
-.visitor-map-label{font-size:.75rem;line-height:1.5}
-.visitor-map:hover .visitor-map-image,.visitor-map:focus-visible .visitor-map-image{opacity:1;filter:none}
-.visitor-map:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:2px}
-@media(prefers-reduced-motion:reduce){.visitor-map-image{transition:none}}
+/* A compact counter in the footer corner; the globe lives at /xx/. */
+footer .footer-links{display:flex;align-items:center;justify-content:flex-end;gap:20px;margin-left:auto;font-size:.75rem}
+footer .footer-counter{display:block;line-height:1;color:var(--muted);opacity:.75}
+.footer-counter img{display:block;max-width:160px;max-height:20px;width:auto;height:auto}
+.footer-counter:hover,.footer-counter:focus-visible{opacity:1}
+.footer-counter:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
