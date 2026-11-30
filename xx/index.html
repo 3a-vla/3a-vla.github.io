@@ -4,35 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <title>Visitor globe · 3A-VLA</title>
-  <link rel="icon" type="image/svg+xml" href="../assets/brand/v11/icon.svg">
-  <link rel="stylesheet" href="globe.css?v=1">
-  <script src="vendor/d3.min.js" defer></script>
-  <script src="globe.js?v=1" defer></script>
+  <meta http-equiv="refresh" content="0; url=../insights/">
+  <link rel="canonical" href="https://3a-vla.github.io/insights/">
+  <title>Visitor insights · 3A-VLA</title>
+  <script>window.location.replace('../insights/' + window.location.search + window.location.hash);</script>
 </head>
-<body>
-  <main>
-    <header><a href="../">3A-VLA</a><span>Visitor globe</span></header>
-    <section class="dashboard" aria-label="Visitor statistics">
-      <div class="globe-panel">
-        <svg id="globe" viewBox="0 0 320 320" role="img" aria-label="Rotating globe showing visitor countries"></svg>
-        <div class="globe-controls"><button id="rotation" type="button" aria-pressed="false">Pause rotation</button><button id="reset" type="button">Reset view</button></div>
-        <p class="hint">Drag to rotate · Select a country</p>
-        <p id="selection" aria-live="polite">Loading visitor data…</p>
-      </div>
-      <div class="stats-panel">
-        <h1>Where visitors come from</h1>
-        <p class="summary"><strong id="total">—</strong> visits <span>·</span> <strong id="country-count">—</strong> countries / regions</p>
-        <p id="data-status" role="status">Loading latest counts…</p>
-        <div class="table-scroll"><table><thead><tr><th scope="col">Country / region</th><th scope="col">Visits</th></tr></thead><tbody id="country-rows"></tbody></table></div>
-        <p class="empty" id="empty" hidden>No visits have been recorded yet.</p>
-      </div>
-    </section>
-    <footer>
-      <p>Country-level estimates. Counts follow the provider’s visitor rules.</p>
-      <p>Data refreshes about every 30 minutes. <a href="https://s05.flagcounter.com/countries/NEb2/" target="_blank" rel="noopener">View latest source counts</a></p>
-    </footer>
-    <noscript><p>Enable JavaScript to explore the globe, or <a href="https://s05.flagcounter.com/countries/NEb2/">open the country counts</a>.</p></noscript>
-  </main>
-</body>
+<body><p><a href="../insights/">Open visitor insights</a></p></body>
 </html>
