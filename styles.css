@@ -80,8 +80,13 @@
 
 #table-mc thead .task-icon{background:transparent;mix-blend-mode:multiply;margin-right:7px;width:22px;height:22px}
 
-/* Keep the public traffic totals at the very bottom of the page. */
+/* A quiet visitor map at the very bottom of the page. */
 footer.wrap{flex-wrap:wrap}
-footer .site-statistics{flex-basis:100%;order:4;display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.875rem;letter-spacing:0}
-.site-statistics>span{white-space:nowrap}
-.site-statistics strong{margin-left:6px;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+footer .site-statistics{flex-basis:100%;order:4;display:flex;justify-content:center;padding-top:6px}
+.visitor-map{display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--muted);text-align:center}
+.visitor-map-image{display:block;width:160px;height:90px;opacity:.65;filter:saturate(.15);transition:opacity .2s,filter .2s}
+.visitor-map-image img,.visitor-map-image svg{display:block;width:160px;height:90px;object-fit:contain}
+.visitor-map-label{font-size:.75rem;line-height:1.5}
+.visitor-map:hover .visitor-map-image,.visitor-map:focus-visible .visitor-map-image{opacity:1;filter:none}
+.visitor-map:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:2px}
+@media(prefers-reduced-motion:reduce){.visitor-map-image{transition:none}}
