@@ -1,7 +1,7 @@
 {
   "counter": "NEb2",
   "source": "https://s05.flagcounter.com/countries/NEb2/",
-  "updated_at": "2026-12-04T21:42:00+00:00",
+  "updated_at": "2026-12-05T03:09:20+00:00",
   "countries": [
     {
       "code": "US",
@@ -36,6 +36,11 @@
     {
       "code": "IN",
       "name": "India",
+      "visits": 1
+    },
+    {
+      "code": "PS",
+      "name": "Palestinian Territory",
       "visits": 1
     },
     {
