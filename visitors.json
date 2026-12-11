@@ -1,12 +1,12 @@
 {
   "counter": "NEb2",
   "source": "https://s05.flagcounter.com/countries/NEb2/",
-  "updated_at": "2026-12-10T10:52:06+00:00",
+  "updated_at": "2026-12-11T04:28:09+00:00",
   "countries": [
     {
       "code": "CN",
       "name": "China",
-      "visits": 38
+      "visits": 40
     },
     {
       "code": "US",
@@ -16,7 +16,7 @@
     {
       "code": "SG",
       "name": "Singapore",
-      "visits": 13
+      "visits": 16
     },
     {
       "code": "JP",
@@ -29,14 +29,14 @@
       "visits": 6
     },
     {
-      "code": "KR",
-      "name": "South Korea",
+      "code": "HK",
+      "name": "Hong Kong",
       "visits": 4
     },
     {
-      "code": "HK",
-      "name": "Hong Kong",
-      "visits": 2
+      "code": "KR",
+      "name": "South Korea",
+      "visits": 4
     },
     {
       "code": "IN",
