@@ -1,7 +1,7 @@
 {
   "counter": "NEb2",
   "source": "https://s05.flagcounter.com/countries/NEb2/",
-  "updated_at": "2026-12-12T11:32:30+00:00",
+  "updated_at": "2026-12-13T03:20:43+00:00",
   "countries": [
     {
       "code": "CN",
@@ -47,6 +47,11 @@
       "code": "GB",
       "name": "United Kingdom",
       "visits": 2
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "visits": 1
     },
     {
       "code": "PS",
