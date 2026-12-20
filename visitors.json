@@ -1,7 +1,7 @@
 {
   "counter": "NEb2",
   "source": "https://s05.flagcounter.com/countries/NEb2/",
-  "updated_at": "2026-12-20T14:40:11+00:00",
+  "updated_at": "2026-12-20T18:54:04+00:00",
   "countries": [
     {
       "code": "CN",
@@ -61,6 +61,11 @@
     {
       "code": "PS",
       "name": "Palestinian Territory",
+      "visits": 1
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
       "visits": 1
     },
     {
